@@ -2,7 +2,7 @@
 
 An image slideshow with a gallery below it, in plain HTML, CSS and JavaScript. Made as a task during my Code Alpha internship.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ## Run it
 
