@@ -28,7 +28,7 @@ body {
     border-radius: 10px;
 }
 
-a.prev, a.next {
+.prev, .next {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
@@ -45,15 +45,15 @@ a.prev, a.next {
     transition: background-color 0.6s ease;
 }
 
-a.prev {
+.prev {
     left: 10px;
 }
 
-a.next {
+.next {
     right: 10px;
 }
 
-a.prev:hover, a.next:hover {
+.prev:hover, .next:hover {
     background-color: rgba(0, 0, 0, 0.8);
 }
 
@@ -77,6 +77,8 @@ a.prev:hover, a.next:hover {
 
 .dot {
     cursor: pointer;
+    border: none;
+    padding: 0;
     height: 15px;
     width: 15px;
     margin: 0 2px;
